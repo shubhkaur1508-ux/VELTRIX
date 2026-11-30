@@ -1,0 +1,6 @@
+.featured-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.text-link { color: var(--gold-dark); font-weight: 700; font-size: 13px; letter-spacing: 0.4px; text-transform: uppercase; transition: color 0.2s ease; }
+.text-link:hover { color: var(--ink); }
+.car-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; margin-top: 38px; }
+@media (max-width: 960px) { .car-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .featured-heading { align-items: flex-start; flex-direction: column; } .car-grid { grid-template-columns: 1fr; } }

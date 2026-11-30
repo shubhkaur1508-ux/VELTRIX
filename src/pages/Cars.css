@@ -1,0 +1,120 @@
+.cars-page {
+  min-height: 75vh;
+}
+
+.cars-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.results-count {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.results-count strong {
+  color: var(--ink);
+}
+
+.cars-toolbar {
+  display: grid;
+  grid-template-columns: 1.6fr 0.7fr 0.7fr;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input-wrap svg {
+  position: absolute;
+  left: 16px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.search-input-wrap input {
+  width: 100%;
+  padding: 14px 16px 14px 44px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  outline-color: var(--gold);
+  font-size: 14px;
+}
+
+.cars-toolbar select {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  outline-color: var(--gold);
+  font-size: 14px;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.body-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.body-pill {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  transition: all 0.2s ease;
+}
+
+.body-pill:hover {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.body-pill.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.clear-filters-link {
+  margin-left: auto;
+  background: none;
+  border: 0;
+  color: var(--gold-dark);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.no-results {
+  margin-top: 36px;
+  padding: 70px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.no-results h2 {
+  font: 600 28px "Playfair Display", serif;
+}
+
+.no-results p {
+  color: var(--muted);
+  margin: 12px 0 24px;
+}
+
+@media (max-width: 820px) {
+  .cars-toolbar { grid-template-columns: 1fr; }
+}
